@@ -1,4 +1,35 @@
 {
-  "version": 1,
-  "files": {}
+  "files": {
+    "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/483MD234CE71310B5406C882267FD20999F9A.PDF": {
+      "fetched_at": "2026-12-28T15:19:57.495498+00:00",
+      "filename": "rbi__483MD234CE71310B5406C882267FD20999F9A.PDF",
+      "regulator": "RBI",
+      "sha256": "85816707b95e1a3be33d4e3840614f1fadfb4c7f42aa2f65885bfe8a9f52d5e9"
+    },
+    "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/484MD241220269420711B02724BCAA0968EF562A3B5BD.PDF": {
+      "fetched_at": "2026-12-28T15:19:56.195597+00:00",
+      "filename": "rbi__484MD241220269420711B02724BCAA0968EF562A3B5BD.PDF",
+      "regulator": "RBI",
+      "sha256": "e15a7fdb02dd23293cef87824cde26850ec481e8b5dee25126df4492848df001"
+    },
+    "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/485MD188CA09AFA434EBF9CBB47A64AF8AD38.PDF": {
+      "fetched_at": "2026-12-28T15:19:54.895575+00:00",
+      "filename": "rbi__485MD188CA09AFA434EBF9CBB47A64AF8AD38.PDF",
+      "regulator": "RBI",
+      "sha256": "c27abd91df3e853434951416531aa48c5b3dcf9b57b5e7fcda6dab240d2a2739"
+    },
+    "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT348AB7B0DEDA66E43A1AE5FFC8395EABB75.PDF": {
+      "fetched_at": "2026-12-28T15:19:59.955436+00:00",
+      "filename": "rbi__NT348AB7B0DEDA66E43A1AE5FFC8395EABB75.PDF",
+      "regulator": "RBI",
+      "sha256": "157b2ae30950712a254365c82cae64417d797e70630e1636f7e27da622cb4092"
+    },
+    "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT349E7A8C99482B84E258D2EE24571C43696.PDF": {
+      "fetched_at": "2026-12-28T15:19:58.746645+00:00",
+      "filename": "rbi__NT349E7A8C99482B84E258D2EE24571C43696.PDF",
+      "regulator": "RBI",
+      "sha256": "4244a24c9a315e694a03a9618552eaaeb1042313d817c0ff9d5a35aa4428e99c"
+    }
+  },
+  "version": 1
 }
